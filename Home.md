@@ -7,7 +7,3 @@ Heroku: https://yu-huisiyu-webdev.herokuapp.com
 Project:
 
 Assignment1:
-Assignment1:
-Assignment1:
-Assignment1:
-Assignment1:
